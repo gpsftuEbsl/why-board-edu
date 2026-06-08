@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>四象限共用黑板</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- 引入 Google Fonts 中適合粉筆字的字體 -->
+  <link href="https://fonts.googleapis.com/css2?family=Chilanka&family=Liu+Jian+Mao+Cao&display=swap" rel="stylesheet">
+  <!-- 引入 Gun.js 作為 P2P 即時資料庫 (免後端) -->
+  <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+</head>
+<body>
+  <div class="board-container">
+    <div class="quadrant" id="q1">
+      <textarea class="chalk-text" placeholder="在這裡寫字... (第一象限)"></textarea>
+    </div>
+    <div class="quadrant" id="q2">
+      <textarea class="chalk-text" placeholder="在這裡寫字... (第二象限)"></textarea>
+    </div>
+    <div class="quadrant" id="q3">
+      <textarea class="chalk-text" placeholder="在這裡寫字... (第三象限)"></textarea>
+    </div>
+    <div class="quadrant" id="q4">
+      <textarea class="chalk-text" placeholder="在這裡寫字... (第四象限)"></textarea>
+    </div>
+    
+    <!-- 中間的十字分隔線 -->
+    <div class="divider horizontal"></div>
+    <div class="divider vertical"></div>
+  </div>
+
+  <div class="status">
+    <span id="sync-status">🟢 已連線 - 即時同步中</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
